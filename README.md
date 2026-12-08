@@ -16,8 +16,7 @@ Personal portfolio website (Version 6.13) featuring a red, white, and black retr
 
 - **Forma** — evidence-grounded candidate intelligence startup work
 - **Student Performance Predictor** — applied machine-learning project
-- **3D PC Builder** — interactive hardware concept
-- **Community Carpooling** — independent MyGate-inspired gated-community ride-sharing concept (in development; not an official MyGate integration or partnership)
+- **Formfactor — 3D PC Builder** — completed interactive 3D PC builder with component selection, compatibility checks, and build showcase. [Launch live demo](https://pcbuilderview.vercel.app/)
 
 ## Run locally
 
@@ -25,7 +24,7 @@ Open `index.html` directly in your browser. An internet connection is required t
 
 ## Deployment
 
-This is a static site. Deploy `index.html` using GitHub Pages (if suitable for the intended visibility), Vercel, or any static hosting service. **The GitHub repository is private; do not publish the site unless you intend to.**
+This is a static site. Deploy `index.html` using GitHub Pages (if suitable for the intended visibility), Vercel, or any static hosting service. Check repository visibility and hosting settings before publishing.
 
 ## License
 
