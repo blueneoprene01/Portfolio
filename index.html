@@ -585,6 +585,35 @@ a.formfactor-card:focus-visible,a.live-project-card:focus-visible{outline:3px so
 a.formfactor-card .project-visual,a.live-project-card .project-visual{cursor:pointer}
 a.formfactor-card .text-link,a.live-project-card .text-link{pointer-events:none}
 
+/* Featured project parity: identical hierarchy and glass-panel design to Metrik.
+   Both project surfaces are real anchors and remain opaque, including during scroll. */
+.work-featured-list{display:grid;gap:28px;margin-top:50px}
+.work-featured-list > .featured{margin:0;min-height:560px;opacity:1!important;visibility:visible!important;transform:none;cursor:pointer;text-decoration:none;color:#fff}
+.work-featured-list > .featured:visited{color:#fff}
+.work-featured-list > .featured:focus-visible{outline:3px solid var(--red);outline-offset:5px}
+.work-featured-list > .featured .left{min-width:0}
+.work-featured-list > .featured h3{font-size:clamp(44px,5.3vw,86px);line-height:.95;letter-spacing:-.075em;overflow-wrap:normal}
+.work-featured-list > .featured h3 .feature-accent{color:#ff6268}
+.work-featured-list > .featured .description{color:#c2c2c2}
+.work-featured-list > .featured .visit-link{pointer-events:none}
+.work-featured-list > .featured:hover .visit-link,.work-featured-list > .featured:focus-visible .visit-link{background:#fff;color:#111}
+.work-featured-list > .featured .right{min-height:520px}
+.work-featured-list > .predictor-feature .right{background:radial-gradient(ellipse at 72% 30%,#fa787a 0%,#ce2d44 27%,#64172e 62%,#240e1a 100%)}
+.work-featured-list > .formfactor-feature .right{background:radial-gradient(ellipse at 69% 29%,#ff7970 0%,#d63237 29%,#75101b 62%,#23080d 100%)}
+.work-featured-list > .featured .glass-screen{isolation:isolate}
+.work-featured-list > .featured .glass-screen h4{font-size:clamp(43px,5.5vw,80px)}
+@media(max-width:800px){
+ .work-featured-list > .featured{grid-template-columns:1fr}
+ .work-featured-list > .featured .right{min-height:440px;border-left:0;border-top:1px solid #444}
+ .work-featured-list > .featured h3{font-size:clamp(42px,8vw,70px)}
+}
+@media(max-width:540px){
+ .work-featured-list > .featured h3{font-size:clamp(38px,10vw,56px)}
+ .work-featured-list > .featured .right{min-height:370px}
+ .work-featured-list > .featured .glass-screen{top:9%;bottom:9%;left:7%;right:7%}
+ .work-featured-list > .featured .glass-screen h4{font-size:clamp(40px,10vw,60px)}
+}
+
 </style>
 </head>
 <body>
@@ -622,9 +651,49 @@ a.formfactor-card .text-link,a.live-project-card .text-link{pointer-events:none}
 <section class="section about" id="about"><div class="container"><div class="section-header overline reveal"><span><span class="index">01 /</span> ABOUT THE PERSON</span><p>Some people see what is. I also wonder what could be.</p></div><div class="about-layout"><div class="about-copy"><h2 class="h2 reveal">BUILT<br>TO <em>ASK.</em></h2><p class="reveal">I'm a second-year <strong>Electronics and Computer Engineering student at MIT Manipal</strong>. I enjoy moving between software, product interfaces, hardware, and emerging technologies—especially when they intersect.</p><p class="reveal">I'm a <strong>founding member of <a class="red morph-target" href="https://forma-one-ebon.vercel.app/" target="_blank" rel="noopener noreferrer">Metrik ↗</a></strong>, a startup exploring evidence-grounded candidate intelligence. For me, engineering is as much about asking better questions as it is about writing better code.</p><div class="about-note reveal">Currently exploring AI systems, computing hardware, interactions, materials, and how thoughtful engineering makes products feel inevitable.</div></div><div class="about-display reveal" aria-label="Tactile illustration with AJ initials"><div class="screw a"></div><div class="screw b"></div><div class="screw c"></div><div class="screw d"></div><div class="screen"><div class="crosshair"><div class="center">AJ.</div></div><div class="screen-label"><span>ANALYZE / EXPERIMENT / BUILD</span><span>001</span></div></div></div></div></div></section>
 <section class="section work" id="work"><div class="container"><div class="section-header overline reveal"><span><span class="index">02 /</span> SELECTED WORK</span><p>Ideas are interesting. Making them tangible is the point.</p></div><div class="work-intro"><h2 class="h2 reveal">WORK THAT<br><span class="red">MATTERS.</span></h2><p class="reveal">A flagship startup, applied AI, and an interactive 3D hardware-building experience.</p></div>
 <article class="featured reveal" aria-labelledby="metrikTitle"><div class="left"><div class="feature-top"><span class="feature-no">01</span><span class="overline">FLAGSHIP / STARTUP / FOUNDING MEMBER</span></div><div><h3 id="metrikTitle">METRIK<span class="dot">.</span></h3><p class="subtitle">Intelligence grounded in evidence, not guesswork.</p><p class="description">Metrik explores candidate intelligence through structured information, evidence-backed insights, transparent ranking, and source-linked results. I'm part of the founding team building the product.</p></div><div class="feature-bottom"><div class="outline-tags"><span class="outline-tag">STARTUP</span><span class="outline-tag">AI</span><span class="outline-tag">PRODUCT</span></div><a class="visit-link morph-target" href="https://forma-one-ebon.vercel.app/" target="_blank" rel="noopener noreferrer">VIEW LIVE PRODUCT <span>↗</span></a></div></div><div class="right"><div class="feature-mesh"></div><div class="glass-screen"><div class="screen-top"><strong>METRIK / SIGNAL</strong><span>LIVE PRODUCT ↗</span></div><div class="line-rule"></div><h4>Evidence.<br>Clarity.<br>Decisions.</h4><div class="screen-desc">A clearer lens on candidate information.</div><div class="glass-rows"><div class="glass-row"><span>DOCUMENT SIGNAL</span><b>TRACEABLE ✓</b></div><div class="glass-row"><span>RANKING SYSTEM</span><b>EXPLAINABLE ✓</b></div><div class="glass-row"><span>INSIGHT LAYER</span><b>CONNECTED ✓</b></div></div></div></div></article>
-<div class="work-grid"><a class="project-card live-project-card" aria-labelledby="predictTitle" href="https://student-performace-predictorv3.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Student Performance Predictor — live project"><div class="project-visual ai"><div class="ai-ui"><span class="mini">PREDICTIVE MODEL / EXPERIMENT</span><div><strong>Performance<br>Predictor</strong></div><div class="ai-chart"><i style="--height:38%"></i><i style="--height:60%"></i><i style="--height:45%"></i><i style="--height:81%"></i><i style="--height:68%"></i></div></div></div><div class="project-body"><div class="top"><span>02 / MACHINE LEARNING</span><span>PROJECT</span></div><h3 id="predictTitle">Student Performance Predictor</h3><p>An applied AI project exploring how input data can inform predictions about student academic outcomes.</p><span class="text-link">TRY LIVE PROJECT <span>↗</span></span></div></a>
-<a class="project-card formfactor-card" aria-labelledby="pcTitle" href="https://pcbuilderview.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Formfactor 3D PC Builder — live project"><div class="project-visual pc"><div class="chip"><strong>BUILD.</strong></div></div><div class="project-body"><div class="top"><span>03 / INTERACTIVE HARDWARE</span><span>LIVE PROJECT</span></div><h3 id="pcTitle">Formfactor — 3D PC Builder</h3><p>A fully functional interactive 3D PC builder featuring component selection, procedural hardware visualization, compatibility checks, customizable lighting, and a finished-build showcase.</p><span class="text-link">EXPLORE LIVE BUILD <span>↗</span></span></div></a>
-
+<div class="work-featured-list">
+<a class="featured feature-project predictor-feature" aria-labelledby="predictTitle" href="https://student-performace-predictorv3.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open the live Student Performance Predictor application">
+  <div class="left">
+    <div class="feature-top"><span class="feature-no">02</span><span class="overline">MACHINE LEARNING / DEPLOYED PROJECT</span></div>
+    <div>
+      <h3 id="predictTitle">STUDENT<br>PERFORMANCE<br><span class="feature-accent">PREDICTOR.</span></h3>
+      <p class="subtitle">Applied machine learning, made interactive.</p>
+      <p class="description">Explore a deployed prediction application that uses structured inputs to estimate student academic performance. Built as an end-to-end experiment in data, modelling, and accessible product design.</p>
+    </div>
+    <div class="feature-bottom"><div class="outline-tags"><span class="outline-tag">PYTHON</span><span class="outline-tag">MACHINE LEARNING</span><span class="outline-tag">WEB APP</span></div><span class="visit-link">TRY LIVE PROJECT <span aria-hidden="true">↗</span></span></div>
+  </div>
+  <div class="right predictor-visual" aria-hidden="true">
+    <div class="feature-mesh"></div>
+    <div class="glass-screen">
+      <div class="screen-top"><strong>PREDICTOR / ANALYTICS</strong><span>LIVE APP ↗</span></div>
+      <div class="line-rule"></div>
+      <h4>Data.<br>Patterns.<br>Insight.</h4>
+      <div class="screen-desc">An interactive academic performance prediction experience.</div>
+      <div class="glass-rows"><div class="glass-row"><span>MODEL INPUTS</span><b>STRUCTURED ✓</b></div><div class="glass-row"><span>INFERENCE</span><b>INTERACTIVE ✓</b></div><div class="glass-row"><span>APPLICATION</span><b>DEPLOYED ✓</b></div></div>
+    </div>
+  </div>
+</a>
+<a class="featured feature-project formfactor-feature" aria-labelledby="pcTitle" href="https://pcbuilderview.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open the live Formfactor 3D PC Builder">
+  <div class="left">
+    <div class="feature-top"><span class="feature-no">03</span><span class="overline">INTERACTIVE HARDWARE / DEPLOYED PROJECT</span></div>
+    <div>
+      <h3 id="pcTitle">FORM<span class="feature-accent">FACTOR.</span></h3>
+      <p class="subtitle">Build it. Inspect it. Bring it to life.</p>
+      <p class="description">An interactive 3D PC configurator with component selection, procedural hardware visualization, compatibility checks, customizable RGB lighting, and a finished-build showcase.</p>
+    </div>
+    <div class="feature-bottom"><div class="outline-tags"><span class="outline-tag">THREE.JS</span><span class="outline-tag">NEXT.JS</span><span class="outline-tag">3D INTERACTION</span></div><span class="visit-link">EXPLORE LIVE BUILD <span aria-hidden="true">↗</span></span></div>
+  </div>
+  <div class="right formfactor-visual" aria-hidden="true">
+    <div class="feature-mesh"></div>
+    <div class="glass-screen">
+      <div class="screen-top"><strong>FORMFACTOR / ASSEMBLY</strong><span>LIVE PROJECT ↗</span></div>
+      <div class="line-rule"></div>
+      <h4>Build.<br>Inspect.<br>Explore.</h4>
+      <div class="screen-desc">A hands-on interactive 3D hardware-building experience.</div>
+      <div class="glass-rows"><div class="glass-row"><span>3D ASSEMBLY</span><b>INTERACTIVE ✓</b></div><div class="glass-row"><span>COMPATIBILITY</span><b>CHECKED ✓</b></div><div class="glass-row"><span>BUILD SHOWCASE</span><b>READY ✓</b></div></div>
+    </div>
+  </div>
+</a>
 </div></div></section>
 <section class="section toolkit" id="toolkit"><div class="container"><div class="section-header overline reveal"><span><span class="index">03 /</span> THE TOOLKIT</span><p>Tools change. The instinct to learn stays.</p></div><div class="toolkit-layout"><h2 class="h2 reveal">WHAT<br>I <span class="red">USE.</span></h2><div class="toolkit-list"><div class="toolkit-item reveal"><span class="count">01</span><div><h3>C / C++</h3><p>Systems thinking, fundamentals, and problem solving.</p></div><span class="plus">+</span></div><div class="toolkit-item reveal"><span class="count">02</span><div><h3>Python</h3><p>Building, experimenting, automation, and data work.</p></div><span class="plus">+</span></div><div class="toolkit-item reveal"><span class="count">03</span><div><h3>Artificial Intelligence</h3><p>Applied models, intelligent workflows, and product ideas.</p></div><span class="plus">+</span></div><div class="toolkit-item reveal"><span class="count">04</span><div><h3>Interfaces & Interaction</h3><p>Frontend design, prototyping, motion, and usability.</p></div><span class="plus">+</span></div><div class="toolkit-item reveal"><span class="count">05</span><div><h3>Hardware Curiosity</h3><p>Processors, devices, materials, and consumer technology.</p></div><span class="plus">+</span></div></div></div></div></section>
 <section class="section beyond" id="beyond"><div class="container"><div class="section-header overline reveal"><span><span class="index">04 /</span> OUTSIDE THE CODE</span><p>Interests that keep the perspective wide.</p></div><div class="beyond-intro"><h2 class="h2 reveal">NOT JUST<br><span class="red">A SCREEN.</span></h2><p>What I read, play, study, and think about beyond engineering.</p></div><div class="interests-grid"><article class="interest-card reveal"><span class="num">01 / THE BEAUTIFUL GAME</span><span class="interest-visual visual-football" aria-hidden="true"><svg class="football-scene" viewBox="0 0 240 175" xmlns="http://www.w3.org/2000/svg">
