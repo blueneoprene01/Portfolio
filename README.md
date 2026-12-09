@@ -14,8 +14,8 @@ Personal portfolio website (Version 6.13) featuring a red, white, and black retr
 
 ## Work highlighted
 
-- **Forma** — evidence-grounded candidate intelligence startup work
-- **Student Performance Predictor** — applied machine-learning project
+- **Metrik** (formerly Forma) — evidence-grounded candidate intelligence startup. [Live product](https://forma-one-ebon.vercel.app/)
+- **Student Performance Predictor** — deployed machine-learning project. [Try live project](https://student-performace-predictorv3.vercel.app/)
 - **Formfactor — 3D PC Builder** — completed interactive 3D PC builder with component selection, compatibility checks, and build showcase. [Launch live demo](https://pcbuilderview.vercel.app/)
 
 ## Run locally
